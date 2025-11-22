@@ -1,0 +1,15 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"B:/Unreal Engine 5/Test_Box/Content/Characters/BP_Test_BoxCharacter.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/ThirdPerson/Lvl_ThirdPerson.umap",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/4U/4S1WD20T74WQP1SZ9G2UNR.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/Characters/BP_PiackupBox.uasset"
+			]
+		}
+	]
+}

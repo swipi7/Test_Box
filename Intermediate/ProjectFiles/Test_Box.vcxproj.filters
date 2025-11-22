@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Test_Box.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Test_Box.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Test_BoxEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Test_Box">
+      <UniqueIdentifier>{E1148BCE-3010-3C1F-95C6-34F9B126264E}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\PickupBox.cpp">
+      <Filter>Source\Test_Box</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\PickupBox.h">
+      <Filter>Source\Test_Box</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\Test_Box\Test_Box.Build.cs">
+      <Filter>Source\Test_Box</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Test_Box\Test_Box.cpp">
+      <Filter>Source\Test_Box</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Test_Box.h">
+      <Filter>Source\Test_Box</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Test_BoxCharacter.cpp">
+      <Filter>Source\Test_Box</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Test_BoxCharacter.h">
+      <Filter>Source\Test_Box</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Test_BoxGameMode.cpp">
+      <Filter>Source\Test_Box</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Test_BoxGameMode.h">
+      <Filter>Source\Test_Box</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Test_BoxPlayerController.cpp">
+      <Filter>Source\Test_Box</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Test_BoxPlayerController.h">
+      <Filter>Source\Test_Box</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Combat">
+      <UniqueIdentifier>{061487A5-0571-381A-B942-627753F28323}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\CombatCharacter.cpp">
+      <Filter>Source\Test_Box\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\CombatCharacter.h">
+      <Filter>Source\Test_Box\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\CombatGameMode.cpp">
+      <Filter>Source\Test_Box\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\CombatGameMode.h">
+      <Filter>Source\Test_Box\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\CombatPlayerController.cpp">
+      <Filter>Source\Test_Box\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\CombatPlayerController.h">
+      <Filter>Source\Test_Box\Variant_Combat</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Combat\AI">
+      <UniqueIdentifier>{5ACC1CC4-6D33-3BC1-BC44-9E9D332FD2EC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatAIController.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatAIController.h">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatEnemy.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatEnemy.h">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatEnemySpawner.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatEnemySpawner.h">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatStateTreeUtility.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\AI\CombatStateTreeUtility.h">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\AI\EnvQueryContext_Player.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\AI\EnvQueryContext_Player.h">
+      <Filter>Source\Test_Box\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Combat\Animation">
+      <UniqueIdentifier>{F3E05DA1-294C-3183-9C53-94746FD2812C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.h">
+      <Filter>Source\Test_Box\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Animation\AnimNotify_CheckCombo.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Animation\AnimNotify_CheckCombo.h">
+      <Filter>Source\Test_Box\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Animation\AnimNotify_DoAttackTrace.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Animation\AnimNotify_DoAttackTrace.h">
+      <Filter>Source\Test_Box\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Combat\Gameplay">
+      <UniqueIdentifier>{343619FB-7BC1-3684-9B40-A2A9693FD47F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatActivationVolume.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatActivationVolume.h">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatCheckpointVolume.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatCheckpointVolume.h">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatDamageableBox.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatDamageableBox.h">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatDummy.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatDummy.h">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatLavaFloor.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Gameplay\CombatLavaFloor.h">
+      <Filter>Source\Test_Box\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Combat\Interfaces">
+      <UniqueIdentifier>{05CB3652-E75B-3EAF-8068-D519E88852F1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Interfaces\CombatActivatable.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Interfaces\CombatActivatable.h">
+      <Filter>Source\Test_Box\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Interfaces\CombatAttacker.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Interfaces\CombatAttacker.h">
+      <Filter>Source\Test_Box\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\Interfaces\CombatDamageable.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\Interfaces\CombatDamageable.h">
+      <Filter>Source\Test_Box\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Combat\UI">
+      <UniqueIdentifier>{C49582B2-7D4B-3667-9D34-62F8EBDDB9AF}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Combat\UI\CombatLifeBar.cpp">
+      <Filter>Source\Test_Box\Variant_Combat\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Combat\UI\CombatLifeBar.h">
+      <Filter>Source\Test_Box\Variant_Combat\UI</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Platforming">
+      <UniqueIdentifier>{9FB60A42-15AB-39B8-98AB-C99B28B2968A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Platforming\PlatformingCharacter.cpp">
+      <Filter>Source\Test_Box\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Platforming\PlatformingCharacter.h">
+      <Filter>Source\Test_Box\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Platforming\PlatformingGameMode.cpp">
+      <Filter>Source\Test_Box\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Platforming\PlatformingGameMode.h">
+      <Filter>Source\Test_Box\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Platforming\PlatformingPlayerController.cpp">
+      <Filter>Source\Test_Box\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Platforming\PlatformingPlayerController.h">
+      <Filter>Source\Test_Box\Variant_Platforming</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_Platforming\Animation">
+      <UniqueIdentifier>{4F7AF7EF-BF27-38C7-A96F-35D712572A99}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_Platforming\Animation\AnimNotify_EndDash.cpp">
+      <Filter>Source\Test_Box\Variant_Platforming\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_Platforming\Animation\AnimNotify_EndDash.h">
+      <Filter>Source\Test_Box\Variant_Platforming\Animation</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_SideScrolling">
+      <UniqueIdentifier>{7B918443-9065-3F65-A185-B983383FD1B5}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingCameraManager.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingCameraManager.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingCharacter.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingCharacter.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingGameMode.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingGameMode.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingPlayerController.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\SideScrollingPlayerController.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_SideScrolling\AI">
+      <UniqueIdentifier>{89C93D17-F02C-3165-909F-D839FA6EDA6D}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\AI\SideScrollingAIController.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\AI\SideScrollingAIController.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\AI\SideScrollingNPC.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\AI\SideScrollingNPC.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_SideScrolling\Gameplay">
+      <UniqueIdentifier>{E4C9C6F4-DD15-3B72-B785-931FF633AE56}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingPickup.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingPickup.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_SideScrolling\Interfaces">
+      <UniqueIdentifier>{DAE6FAC7-690F-3376-892E-C21FFA47C15F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\Interfaces\SideScrollingInteractable.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\Interfaces\SideScrollingInteractable.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\Test_Box\Variant_SideScrolling\UI">
+      <UniqueIdentifier>{35034341-A3DE-3C0D-886F-FE236B19C307}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\Variant_SideScrolling\UI\SideScrollingUI.cpp">
+      <Filter>Source\Test_Box\Variant_SideScrolling\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\Variant_SideScrolling\UI\SideScrollingUI.h">
+      <Filter>Source\Test_Box\Variant_SideScrolling\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

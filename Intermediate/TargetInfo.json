@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Test_Box",
+			"Path": "..\\Source\\Test_Box.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Test_BoxEditor",
+			"Path": "..\\Source\\Test_BoxEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

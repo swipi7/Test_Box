@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"B:\\Unreal Engine 5\\Test_Box\\Source\\Test_Box\\Test_Box.Build.cs",
+		"B:\\Unreal Engine 5\\Test_Box\\Source\\Test_Box.Target.cs",
+		"B:\\Unreal Engine 5\\Test_Box\\Source\\Test_BoxEditor.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}
