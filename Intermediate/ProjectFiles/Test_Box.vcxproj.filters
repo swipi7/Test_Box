@@ -11,7 +11,10 @@
     <None Include="..\..\Source\Test_BoxEditor.Target.cs">
       <Filter>Source</Filter>
     </None>
+    <None Include="..\..\.gitattributes" />
+    <None Include="..\..\.gitignore" />
     <None Include="..\..\.vsconfig" />
+    <None Include="..\..\UpgradeLog.htm" />
     <Filter Include="Config">
       <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
     </Filter>
@@ -33,10 +36,22 @@
     <Filter Include="Source\Test_Box">
       <UniqueIdentifier>{E1148BCE-3010-3C1F-95C6-34F9B126264E}</UniqueIdentifier>
     </Filter>
+    <ClCompile Include="..\..\Source\Test_Box\PickUpBot.cpp">
+      <Filter>Source\Test_Box</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\PickUpBot.h">
+      <Filter>Source\Test_Box</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\Test_Box\PickupBox.cpp">
       <Filter>Source\Test_Box</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\Test_Box\PickupBox.h">
+      <Filter>Source\Test_Box</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Test_Box\PicUpBot_Controller.cpp">
+      <Filter>Source\Test_Box</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\PicUpBot_Controller.h">
       <Filter>Source\Test_Box</Filter>
     </ClInclude>
     <None Include="..\..\Source\Test_Box\Test_Box.Build.cs">

@@ -10,10 +10,17 @@
 #include "EnhancedInputComponent.h"
 #include "EnhancedInputSubsystems.h"
 #include "InputActionValue.h"
+#include "Kismet/GameplayStatics.h"
+#include "PickupBox.h"
+#include "GameFramework/Actor.h"
 #include "Test_Box.h"
+#include "Net/UnrealNetwork.h"
 
 ATest_BoxCharacter::ATest_BoxCharacter()
 {
+
+	PrimaryActorTick.bCanEverTick = false;
+
 	// Set size for collision capsule
 	GetCapsuleComponent()->InitCapsuleSize(42.f, 96.0f);
 		
@@ -66,13 +73,19 @@ void ATest_BoxCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputC
 		// Looking
 		EnhancedInputComponent->BindAction(LookAction, ETriggerEvent::Triggered, this, &ATest_BoxCharacter::Look);
 
-		PlayerInputComponent->BindAction("Pickup", IE_Pressed, this, &ATest_BoxCharacter::PickupPressed);
-		PlayerInputComponent->BindAction("Pickup", IE_Released, this, &ATest_BoxCharacter::PickupReleased);
+		PlayerInputComponent->BindAction("Pickup", IE_Pressed, this, &ATest_BoxCharacter::InteractPressed);
 	}
 	else
 	{
 		UE_LOG(LogTest_Box, Error, TEXT("'%s' Failed to find an Enhanced Input component! This template is built to use the Enhanced Input system. If you intend to use the legacy system, then you will need to update this C++ file."), *GetNameSafe(this));
 	}
+}
+
+void ATest_BoxCharacter::BeginPlay()
+{
+	Super::BeginPlay();
+
+
 }
 
 void ATest_BoxCharacter::Move(const FInputActionValue& Value)
@@ -135,36 +148,104 @@ void ATest_BoxCharacter::DoJumpEnd()
 	StopJumping();
 }
 
-void ATest_BoxCharacter::SetCanPickup(AActor* NewActor)
-{
-	OverlapActor = NewActor;
-}
 
-void ATest_BoxCharacter::ClearPickup()
+void ATest_BoxCharacter::DropCurrentBox()
 {
-	OverlapActor = nullptr;
-}
-
-void ATest_BoxCharacter::PickupPressed()
-{
-	if (OverlapActor)
+	if (CurrentHeldBox)
 	{
-		HeldActor = OverlapActor;
-
-		UPrimitiveComponent* Prim = Cast<UPrimitiveComponent>(HeldActor->GetRootComponent());
-		if (Prim) Prim->SetSimulatePhysics(false);
-
-		HeldActor->AttachToComponent(GetMesh(), FAttachmentTransformRules::SnapToTargetNotIncludingScale, TEXT("HandSocket"));
+		CurrentHeldBox->ServerDrop();
+		CurrentHeldBox = nullptr;
 	}
 }
 
-void ATest_BoxCharacter::PickupReleased()
+APickupBox* ATest_BoxCharacter::FindPickupBox() const
 {
-	if (HeldActor)
+	// Определяем начало и конец трассировки
+	FVector Start = FollowCamera->GetComponentLocation();
+	FVector End = Start + FollowCamera->GetForwardVector() * 250.f;
+
+	FHitResult Hit;
+	FCollisionQueryParams Params;
+	Params.AddIgnoredActor(this);
+
+	if (GetWorld()->LineTraceSingleByChannel(Hit, Start, End, ECC_Visibility, Params))
 	{
-		HeldActor->DetachFromActor(FDetachmentTransformRules::KeepWorldTransform);
-		UPrimitiveComponent* Prim = Cast<UPrimitiveComponent>(HeldActor->GetRootComponent());
-		if (Prim) Prim->SetSimulatePhysics(true);
-		HeldActor = nullptr;
+		return Cast<APickupBox>(Hit.GetActor());
 	}
+
+	return nullptr;
+}
+
+void ATest_BoxCharacter::InteractPressed()
+{
+	//UE_LOG(LogTemp, Warning, TEXT("%s pressed Interact"), *GetName());
+
+	//// Если держим — бросаем
+	//if (CurrentHeldBox)
+	//{
+	//	Server_TryDrop();
+	//	return;
+	//}
+
+	//// LineTrace от камеры вперед
+	//FVector Start = FollowCamera->GetComponentLocation();
+	//FVector End = Start + FollowCamera->GetForwardVector() * 300.f;
+
+	//FHitResult Hit;
+	//FCollisionQueryParams Params;
+	//Params.AddIgnoredActor(this);
+
+	//bool bHit = GetWorld()->LineTraceSingleByChannel(Hit, Start, End, ECC_Visibility, Params);
+
+	//if (!bHit)
+	//{
+	//	UE_LOG(LogTemp, Warning, TEXT("LineTrace hit nothing"));
+	//	return;
+	//}
+
+	//APickupBox* Box = Cast<APickupBox>(Hit.GetActor());
+	//if (Box)
+	//{
+	//	UE_LOG(LogTemp, Warning, TEXT("LineTrace hit box: %s"), *Box->GetName());
+	//	Server_TryPickup(Box);
+	//}
+
+	if (CurrentHeldBox)
+	{
+		Server_TryDrop();
+		return;
+	}
+
+	if (OverlappingBox)
+	{
+		Server_TryPickup(OverlappingBox);
+	}
+}
+
+void ATest_BoxCharacter::Server_TryPickup_Implementation(APickupBox* Box)
+{
+	if (!Box) return;
+
+	UE_LOG(LogTemp, Warning, TEXT("%s trying to pick up box %s"), *GetName(), *Box->GetName());
+
+	Box->ServerPickup(this);
+	CurrentHeldBox = Box;
+}
+
+void ATest_BoxCharacter::Server_TryDrop_Implementation()
+{
+	if (!CurrentHeldBox) return;
+
+	UE_LOG(LogTemp, Warning, TEXT("%s trying to drop box %s"), *GetName(), *CurrentHeldBox->GetName());
+
+	CurrentHeldBox->ServerDrop();
+	CurrentHeldBox = nullptr;
+}
+
+void ATest_BoxCharacter::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const
+{
+	Super::GetLifetimeReplicatedProps(OutLifetimeProps);
+
+	DOREPLIFETIME(ATest_BoxCharacter, CurrentHeldBox);
+
 }

@@ -5,10 +5,21 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"B:/Unreal Engine 5/Test_Box/Content/Characters/BP_Test_BoxCharacter.uasset",
-				"B:/Unreal Engine 5/Test_Box/Content/ThirdPerson/Lvl_ThirdPerson.umap",
+				"B:/Unreal Engine 5/Test_Box/Content/Characters/BP_PiackupBox.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/Characters/PickUpBot.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/AT/TRRI22M2X29V3OWRVZYSIN.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/WG/J5RISYCVODW8AYSAOKUYF6.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/Characters/AI_BotController.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/Characters/BP_PickUpBot.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/3B/FMA9F30XV1WO95KZK5EIGD.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/M3/6T1XG4EDG4ZEE1U9HMYL4C.uasset",
 				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/4U/4S1WD20T74WQP1SZ9G2UNR.uasset",
-				"B:/Unreal Engine 5/Test_Box/Content/Characters/BP_PiackupBox.uasset"
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/ON/7PQ6MJG48CFOFNOLLYB1IV.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/HC/ER14CA6DB1KI0KSCZ1HWTW.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/X6/OM19VI4PFIFWYJL2LYE2WT.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/DU/IF7TDTHJA1M294QMVL6HDK.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/Characters/PatrolPoint.uasset",
+				"B:/Unreal Engine 5/Test_Box/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/9T/R0LZ032715GAD1WXIFSNUC.uasset"
 			]
 		}
 	]

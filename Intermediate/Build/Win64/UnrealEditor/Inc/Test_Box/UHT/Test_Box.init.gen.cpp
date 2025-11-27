@@ -21,13 +21,13 @@ void EmptyLinkFunctionForGeneratedCodeTest_Box_init() {}
 				SingletonFuncArray,
 				UE_ARRAY_COUNT(SingletonFuncArray),
 				PKG_CompiledIn | 0x00000000,
-				0xB6551096,
-				0x41E238AB,
+				0x3C88257D,
+				0x1CD65ABD,
 				METADATA_PARAMS(0, nullptr)
 			};
 			UECodeGen_Private::ConstructUPackage(Z_Registration_Info_UPackage__Script_Test_Box.OuterSingleton, PackageParams);
 		}
 		return Z_Registration_Info_UPackage__Script_Test_Box.OuterSingleton;
 	}
-	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_Test_Box(Z_Construct_UPackage__Script_Test_Box, TEXT("/Script/Test_Box"), Z_Registration_Info_UPackage__Script_Test_Box, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0xB6551096, 0x41E238AB));
+	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_Test_Box(Z_Construct_UPackage__Script_Test_Box, TEXT("/Script/Test_Box"), Z_Registration_Info_UPackage__Script_Test_Box, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x3C88257D, 0x1CD65ABD));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

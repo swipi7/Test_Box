@@ -5,6 +5,8 @@
 #include "CoreMinimal.h"
 #include "GameFramework/Character.h"
 #include "Logging/LogMacros.h"
+#include "inputMappingContext.h"
+#include "PickupBox.h"
 #include "Test_BoxCharacter.generated.h"
 
 class USpringArmComponent;
@@ -33,6 +35,8 @@ class ATest_BoxCharacter : public ACharacter
 	
 protected:
 
+	virtual void BeginPlay() override;
+
 	/** Jump Input Action */
 	UPROPERTY(EditAnywhere, Category="Input")
 	UInputAction* JumpAction;
@@ -49,24 +53,65 @@ protected:
 	UPROPERTY(EditAnywhere, Category="Input")
 	UInputAction* MouseLookAction;
 
-private:
+	UPROPERTY(EditAnywhere, Category = "Input")
+	UInputAction* PickupAction;
 
-	void PickupPressed();
-	void PickupReleased();
+	void InteractPressed();
+
+	/** Попытка бросить предмет */
+	void DropCurrentBox();
+
+	/** Делает трейc вперёд и ищет коробку */
 
 public:
 
+	
 	/** Constructor */
 	ATest_BoxCharacter();	
-	void SetCanPickup(AActor* NewActor);
-	void ClearPickup();
+	
+	UPROPERTY()
+	APickupBox* OverlappingBox; // коробка, в сфере которой персонаж находится
+
+	UPROPERTY(Replicated)
+	APickupBox* CurrentHeldBox;
+
+	UFUNCTION(Server, Reliable)
+	void Server_TryPickup(APickupBox* Box);
+
+	UFUNCTION(Server, Reliable)
+	void Server_TryDrop();
+
+	/** Handles move inputs from either controls or UI interfaces */
+	UFUNCTION(BlueprintCallable, Category = "Input")
+	virtual void DoMove(float Right, float Forward);
+
+	/** Handles look inputs from either controls or UI interfaces */
+	UFUNCTION(BlueprintCallable, Category = "Input")
+	virtual void DoLook(float Yaw, float Pitch);
+
+	/** Handles jump pressed inputs from either controls or UI interfaces */
+	UFUNCTION(BlueprintCallable, Category = "Input")
+	virtual void DoJumpStart();
+
+	/** Handles jump pressed inputs from either controls or UI interfaces */
+	UFUNCTION(BlueprintCallable, Category = "Input")
+	virtual void DoJumpEnd();
+
+public:
+
+	APickupBox* FindPickupBox() const;
+
+	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+
+	/** Returns CameraBoom subobject **/
+	FORCEINLINE class USpringArmComponent* GetCameraBoom() const { return CameraBoom; }
+
+	/** Returns FollowCamera subobject **/
+	FORCEINLINE class UCameraComponent* GetFollowCamera() const { return FollowCamera; }
+	
 
 private:
-	// объект, возле которого мы стоим
-	AActor* OverlapActor = nullptr;
 
-	// объект, который держим в руках
-	AActor* HeldActor = nullptr;
 
 	UPROPERTY(EditAnywhere)
 	FName AttachSocketName = "hand_rSocket";
@@ -83,31 +128,6 @@ protected:
 
 	/** Called for looking input */
 	void Look(const FInputActionValue& Value);
-
-public:
-
-	/** Handles move inputs from either controls or UI interfaces */
-	UFUNCTION(BlueprintCallable, Category="Input")
-	virtual void DoMove(float Right, float Forward);
-
-	/** Handles look inputs from either controls or UI interfaces */
-	UFUNCTION(BlueprintCallable, Category="Input")
-	virtual void DoLook(float Yaw, float Pitch);
-
-	/** Handles jump pressed inputs from either controls or UI interfaces */
-	UFUNCTION(BlueprintCallable, Category="Input")
-	virtual void DoJumpStart();
-
-	/** Handles jump pressed inputs from either controls or UI interfaces */
-	UFUNCTION(BlueprintCallable, Category="Input")
-	virtual void DoJumpEnd();
-
-public:
-
-	/** Returns CameraBoom subobject **/
-	FORCEINLINE class USpringArmComponent* GetCameraBoom() const { return CameraBoom; }
-
-	/** Returns FollowCamera subobject **/
-	FORCEINLINE class UCameraComponent* GetFollowCamera() const { return FollowCamera; }
+	
 };
 

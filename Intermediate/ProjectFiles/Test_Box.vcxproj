@@ -252,16 +252,27 @@
     <None Include="..\..\Test_Box.uproject"/>
     <None Include="..\..\Source\Test_Box.Target.cs"/>
     <None Include="..\..\Source\Test_BoxEditor.Target.cs"/>
+    <None Include="..\..\.gitattributes"/>
+    <None Include="..\..\.gitignore"/>
     <None Include="..\..\.vsconfig"/>
+    <None Include="..\..\UpgradeLog.htm"/>
     <None Include="..\..\Config\DefaultEditor.ini"/>
     <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini"/>
     <None Include="..\..\Config\DefaultEngine.ini"/>
     <None Include="..\..\Config\DefaultGame.ini"/>
     <None Include="..\..\Config\DefaultInput.ini"/>
+    <ClCompile Include="..\..\Source\Test_Box\PickUpBot.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\PickUpBot.h"/>
     <ClCompile Include="..\..\Source\Test_Box\PickupBox.cpp">
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <ClInclude Include="..\..\Source\Test_Box\PickupBox.h"/>
+    <ClCompile Include="..\..\Source\Test_Box\PicUpBot_Controller.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Test_Box\PicUpBot_Controller.h"/>
     <None Include="..\..\Source\Test_Box\Test_Box.Build.cs"/>
     <ClCompile Include="..\..\Source\Test_Box\Test_Box.cpp">
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
